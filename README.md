@@ -4,7 +4,7 @@ Study notes for UC Berkeley Math 104, Fall 2026, by Green (Sirun) Wang. This is 
 
 ## Interactive Review
 
-[Open the Interactive Review](https://bear1271.github.io/math-104-notes/) on GitHub Pages, or open [docs/index.html](docs/index.html) from a local checkout. The site runs in the browser and includes the class review, practice, proof lab, concept index, dependency map, and labs. Progress is stored in the browser.
+[Open the Interactive Review](https://bear1271.github.io/notes-math-104/) on GitHub Pages, or open [docs/index.html](docs/index.html) from a local checkout. The site runs in the browser and includes the class review, practice, proof lab, concept index, dependency map, and labs. Progress is stored in the browser.
 
 The public edition uses original review summaries with source locators. It does not include course handout prose, exams, or photocopied materials. Explain mode offers self-checks on the static site.
 
